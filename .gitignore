@@ -1,0 +1,45 @@
+# Build folders
+/build/
+/bin/
+/CMakeFiles/
+/CMakeCache.txt
+/*.cmake
+/*.ilk
+/*.obj
+/*.pdb
+/*.ipdb
+/*.tlog
+/*.lastbuildstate
+
+# Visual Studio
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ipch
+
+# Visual Studio Debug directories
+**/x64/Debug/
+**/Debug/
+**/ipch/
+**/Release/
+
+# Visual Studio Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# OS generated
+Thumbs.db
+
+# Ignore temporary image outputs
+photo.png
+photo_*.png
+
+# Keep models and assets under version control
+!models/
+!assets/

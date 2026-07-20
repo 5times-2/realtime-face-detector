@@ -15,12 +15,12 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="face_detection.cpp">
+    <ClCompile Include="..\..\src\main.cpp">
       <Filter>來源檔案</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <None Include="deploy.prototxt">
+    <None Include="..\..\models\deploy.prototxt">
       <Filter>資源檔</Filter>
     </None>
   </ItemGroup>
